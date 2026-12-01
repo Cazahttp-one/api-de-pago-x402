@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: api-de-pago-real
+    env: python
+    plan: free
+    buildCommand: ""
+    startCommand: python3 servidor.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.0
