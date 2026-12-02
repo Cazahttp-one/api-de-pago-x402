@@ -1,0 +1,4 @@
+run = "python3 servidor.py"
+
+[deployment]
+run = ["sh", "-c", "python3 servidor.py"]
